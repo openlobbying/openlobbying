@@ -1156,7 +1156,7 @@ wheels = [
 
 [[package]]
 name = "muckrake"
-version = "0.5.1"
+version = "0.6.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "beautifulsoup4" },
@@ -1178,9 +1178,9 @@ dependencies = [
     { name = "requests" },
     { name = "xlrd" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/9c/3d/e7c193cc215789266bb68b09f653e40b651a5007fc29e37ced1aabbd2e8a/muckrake-0.5.1.tar.gz", hash = "sha256:a79779217d3974ead2331fb74d181dea9728309c1d0316f6fdfa48b827ae1710", size = 76011, upload-time = "2026-11-25T09:54:08.659Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/4b/f3/bdaaed9b3c1505c33bc2977231c9777766123b7b2e7cf27a6ab407bf799d/muckrake-0.6.0.tar.gz", hash = "sha256:ff6f1f241d11d0db88934d46cf7bff295dd78643e4995dbc830b38e1dcdd5d86", size = 92735, upload-time = "2026-11-29T22:59:21.971Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/4c/6b/4f09f40285bcc6116ea429e0081065d606e554869dcb0e12c1163e5166e6/muckrake-0.5.1-py3-none-any.whl", hash = "sha256:d902dea904a6c4714264b9a77794035a2066f0f35257486f69a839b160965a52", size = 91751, upload-time = "2026-11-25T09:54:07.584Z" },
+    { url = "https://files.pythonhosted.org/packages/f3/85/dae91e2b6a0616e3e58f8c157015df4b8246030a2204a84f6d7f73e5580b/muckrake-0.6.0-py3-none-any.whl", hash = "sha256:b161e82777c734b6d5bb7ebdf567c0daaeef4f8300a2c20677966e1f505d7123", size = 110047, upload-time = "2026-11-29T22:59:20.902Z" },
 ]
 
 [[package]]
@@ -1404,7 +1404,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "fastapi", specifier = ">=0.127.0" },
-    { name = "muckrake", specifier = "==0.5.1" },
+    { name = "muckrake", specifier = "==0.6.0" },
     { name = "uvicorn", specifier = ">=0.40.0" },
 ]
 
