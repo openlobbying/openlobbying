@@ -6,7 +6,7 @@ Setup is in the [README](README.md): Prerequisites, then Quickstart.
 
 - `develop` is the default branch and where work is integrated. Branch from `develop` and open pull requests into `develop`. Name branches `<type>/<short-name>`, with types `feature/`, `fix/`, `perf/`, `test/`, `ci/`, `docs/`, `data/` (a new or changed crawler) and `release/`.
 - `main` is protected and only changes through pull requests. It holds released checkpoints.
-- A release is a pull request from `develop` into `main`, merged with a merge commit (not squashed). muckrake is released first, since this repo depends on it, and `main` always pins a muckrake release (see [muckrake](#muckrake)).
+- A release is a pull request from `develop` into `main`, merged with a merge commit (not squashed). muckrake is released first, since this repo depends on it, and `main` always pins a muckrake release (see [muckrake](#muckrake)). Straight after a release, merge `main` back into `develop` (a pull request `main` → `develop`), so the next release pull request is up to date with `main`, which it must be to merge.
 - Hotfixes are not used while the current production site is frozen: fixes go through `develop`. Once the replacement is live, hotfixes branch from `main`, merge into `main`, and are then merged back into `develop`.
 
 ## muckrake
@@ -15,7 +15,7 @@ This repo installs a muckrake release pinned in `pyproject.toml`:
 
 ```toml
 dependencies = [
-    "muckrake==0.5.1",
+    "muckrake==0.6.0",
 ]
 ```
 
