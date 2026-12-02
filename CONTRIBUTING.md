@@ -15,7 +15,7 @@ This repo installs a muckrake release pinned in `pyproject.toml`:
 
 ```toml
 dependencies = [
-    "muckrake==0.6.0",
+    "muckrake==0.6.1",
 ]
 ```
 
