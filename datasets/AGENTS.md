@@ -10,9 +10,7 @@ When fetching data like JSON, HTML or CSV, use `dataset.fetch_text()`, `dataset.
 
 For each dataset, you'll want to create multiple [entities](https://followthemoney.tech/explorer/schemata/) (e.g., [Person](https://followthemoney.tech/explorer/schemata/Person/), Company, Organization, Employment, Representation, etc.). You can create an entity with `entity = dataset.make("Person")`.
 
-Each entity has a unique stable ID that you can generate with `entity.id = dataset.make_id('entity', 'name')`. Prefer unique identifiers such as registration numbers, IDs, etc. If there's no unique identifier, use a combination of properties that are unlikely to change (e.g., name + date of birth for a person).
-
-We use the [org-id](https://org-id.guide/about) schema when available, so if you have a company registration number, you can generate the ID with `dataset.make_id(reg_nr=..., register='GB-COH')`.
+Each entity has a unique stable ID, made with `dataset.make_id(...)`. How to choose it, and when two records may be treated as the same entity, is in org-id's docs: the [identity policy](https://github.com/openlobbying/org-id/blob/main/docs/README.md) and [Stable entity IDs](https://github.com/openlobbying/org-id/blob/main/docs/entity-ids.md). Read them before writing a crawler. In short: prefer the source's own identifiers; with a registration number from a known register, `dataset.make_id(reg_nr=..., register='GB-COH')` gives an [org-id](https://org-id.guide/about) that every dataset with that number shares; otherwise hash what identifies the record, scoped to its context (`dataset.make_id('director', company_id, name)`), and never identify a person by their name alone.
 
 ## Properties
 
