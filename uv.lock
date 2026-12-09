@@ -734,6 +734,15 @@ wheels = [
 ]
 
 [[package]]
+name = "idschemes"
+version = "0.4.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/cc/e5/e742a4fdf2dbba2549b2e3971b520ea13fb3c53d3d8e8ced1b2bf7f8409b/idschemes-0.4.0.tar.gz", hash = "sha256:51f9b370a011f29caf44c32ace26a8c18aa8d6a9a26bdc090b9479336b53763b", size = 181066, upload-time = "2026-12-09T11:29:20.546Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/4f/d2/efdd761824470ab8ec6d2ab97a45c209c025d5e05319dc64804dbe42d2e1/idschemes-0.4.0-py3-none-any.whl", hash = "sha256:116dcabc97c91d36ba5322619c6ed75d004562575933422823619b4b3a6fe8b5", size = 185412, upload-time = "2026-12-09T11:29:19.235Z" },
+]
+
+[[package]]
 name = "iniconfig"
 version = "2.3.1"
 source = { registry = "https://pypi.org/simple" }
@@ -1389,6 +1398,7 @@ version = "0.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "fastapi" },
+    { name = "idschemes" },
     { name = "muckrake" },
     { name = "uvicorn" },
 ]
@@ -1404,6 +1414,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "fastapi", specifier = ">=0.127.0" },
+    { name = "idschemes", specifier = ">=0.4.0" },
     { name = "muckrake", specifier = "==0.6.1" },
     { name = "uvicorn", specifier = ">=0.40.0" },
 ]

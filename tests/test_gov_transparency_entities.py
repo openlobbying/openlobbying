@@ -6,7 +6,7 @@ from datetime import date
 from pathlib import Path
 from typing import TYPE_CHECKING
 
-from org_id import make_hashed_id
+from idschemes import make_hashed_id
 
 if TYPE_CHECKING:
     from datasets.gb.gov_transparency.types import Provenance as ProvenanceT

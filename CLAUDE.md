@@ -29,7 +29,7 @@ Always run Python via `uv` (never `python`/`python3`/`pip` directly). Run muckra
 
 ## Crawler conventions (summary — full contract in `datasets/AGENTS.md`)
 
-- Stable IDs: `dataset.make("Schema")` + `dataset.make_id(...)`; prefer registration numbers (`make_id(reg_nr=..., register='GB-COH')` uses org-id) over name-based hashes. The rules are in org-id's [identity policy](https://github.com/openlobbying/org-id/blob/main/docs/README.md).
+- Stable IDs: `dataset.make("Schema")` + `dataset.make_id(...)`; prefer registration numbers (`make_id(reg_nr=..., register='GB-COH')` uses idschemes) over name-based hashes. The rules are in idschemes' [identity policy](https://github.com/openlobbying/idschemes/blob/main/docs/README.md).
 - Check FtM schema docs for valid properties before adding fields: https://followthemoney.tech/explorer/schemata/
 - `gb/` datasets set `jurisdiction=gb` (`gb-sct` for Scottish); categorise with `topics` (`role.lobby`, `role.pep`, `gov`, …).
 - Fetch via `dataset.fetch_text/json/html` with `cache_days=N`; those responses are cached in the working DB's `cache` table. `dataset.fetch_resource` downloads files to `data/datasets/<name>/resources/` instead. Crash loudly on ambiguous data — never emit a guessed value. Prefer `rigour`/`followthemoney`/`nomenklatura` helpers over hand-rolled normalisation.

@@ -8,7 +8,7 @@ from io import StringIO
 from pathlib import Path
 from typing import Any
 
-from org_id import make_hashed_id
+from idschemes import make_hashed_id
 
 MODULE_PATH = Path("datasets/gb/gov_transparency/crawler.py")
 SPEC = importlib.util.spec_from_file_location(
