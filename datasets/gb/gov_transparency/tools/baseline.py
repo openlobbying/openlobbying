@@ -8,7 +8,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import TYPE_CHECKING, Any
 
-from org_id import make_hashed_id
+from idschemes import make_hashed_id
 
 if TYPE_CHECKING:
     from ..types import Provenance as ProvenanceT

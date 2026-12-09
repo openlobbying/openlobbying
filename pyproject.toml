@@ -9,6 +9,7 @@ authors = [
 requires-python = ">=3.13"
 dependencies = [
     "fastapi>=0.127.0",
+    "idschemes>=0.4.0",
     "muckrake==0.6.1",
     "uvicorn>=0.40.0",
 ]
@@ -53,5 +54,5 @@ explicit_package_bases = true
 mypy_path = "src"
 
 [[tool.mypy.overrides]]
-module = ["odf.*", "openpyxl.*", "org_id.*", "pandas.*", "xlrd.*"]
+module = ["odf.*", "openpyxl.*", "idschemes.*", "pandas.*", "xlrd.*"]
 ignore_missing_imports = true
